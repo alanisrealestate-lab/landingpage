@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- GHL VERSION, built by build_ghl.py. Paste this file into GHL; edit the repo version, not this one. -->
-<!-- LAST CHANGE: Dec 9, 2026: restored 3 hero guarantees -->
+<!-- LAST CHANGE: Dec 9, 2026: design polish - one orange, no black buttons, cleaner footer -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -20,7 +20,7 @@
 <style>
 /* ============================== TOKENS ============================== */
 :root{
-  --orange:#FF9800;         /* brand. Only ever paired with DARK text (8:1). White on #FF9800 is 2.2:1 and fails WCAG. */
+  --orange:#FAA32A;         /* brand = the logo orange, used for every orange accent so the page has one orange. Pair with dark text. */
   --orange-hover:#F08A00;   /* button hover */
   --orange-press:#DB7A00;   /* button active */
   --logo-orange:#FAA32A;    /* exact orange sampled from the logo. Buttons, final banner, accents. Dark text on it = 8.4:1 */
@@ -77,8 +77,9 @@ section{padding:72px 0;scroll-margin-top:var(--header-h)}
 .btn-primary{background:var(--logo-orange);color:var(--ink);box-shadow:0 6px 18px rgba(250,163,42,.35)}
 .btn-primary:hover{background:var(--logo-orange-hover);transform:translateY(-1px)}
 .btn-primary:active{background:var(--logo-orange-press);transform:none}
-.btn-ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
-.btn-ghost:hover{background:var(--ink);color:#fff}
+/* Secondary buttons: dark-orange outline (no black), fills on hover */
+.btn-ghost{background:#fff;color:var(--orange-ink);border-color:var(--orange-ink)}
+.btn-ghost:hover{background:var(--orange-ink);color:#fff}
 .btn-ghost-light{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.55)}
 .btn-ghost-light:hover{background:#fff;color:var(--ink)}
 .btn-dark{background:var(--ink);color:#fff}
@@ -118,8 +119,8 @@ section{padding:72px 0;scroll-margin-top:var(--header-h)}
 /* White footer with orange text. Text uses the darker brand orange (--orange-ink, 4.7:1 on white) so the
    small print stays readable; headings and icons use the logo orange as accents. */
 .footer{background:#fff;color:var(--orange-ink);padding:48px 0 32px;font-size:.92rem;border-top:1px solid var(--orange-tint-2)}
-.footer a{color:var(--orange-ink)}
-.footer a:hover{color:var(--ink)}
+.footer a{color:var(--orange-ink);text-decoration:none}
+.footer a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .footer-grid{display:grid;gap:28px}
 @media (min-width:800px){.footer-grid{grid-template-columns:1.3fr 1fr 1fr}}
 .footer .logo img{height:44px}
@@ -230,7 +231,7 @@ section{padding:72px 0;scroll-margin-top:var(--header-h)}
 
       <div class="card talk" style="margin-top:28px">
         <p><strong>Need to reschedule?</strong> Just call or text <span data-cfg="phoneDisplay">(941) 345-0141</span>.</p>
-        <a class="btn btn-ghost" data-tel href="tel:+19413450141"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call Adrian</a>
+        <a class="btn btn-primary" data-tel href="tel:+19413450141"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call Adrian</a>
       </div>
 
       <div class="back-home" style="text-align:center">

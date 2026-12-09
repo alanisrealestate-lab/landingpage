@@ -19,7 +19,7 @@ LINKS = {
     "thankYouUrl": "/thank-you",
 }
 # Update this line with each change so the pasted copy can be identified.
-LAST_CHANGE = "Dec 9, 2026: restored 3 hero guarantees"
+LAST_CHANGE = "Dec 9, 2026: design polish - one orange, no black buttons, cleaner footer"
 NOTE = "<!-- GHL VERSION, built by build_ghl.py. Paste this file into GHL; edit the repo version, not this one. -->\n<!-- LAST CHANGE: " + LAST_CHANGE + " -->\n"
 
 os.makedirs("ghl", exist_ok=True)

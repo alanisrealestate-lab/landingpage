@@ -250,7 +250,7 @@ page("thank-you.html", "Pick a Time", "Pick a time for your 15-minute visit with
 
       <div class="card talk">
         <p><strong>Rather talk first?</strong> No problem. Adrian will call or text you shortly from <span data-cfg="phoneDisplay">(941) 345-0141</span>.</p>
-        <a class="btn btn-ghost" data-tel href="tel:+19413450141"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call Adrian</a>
+        <a class="btn btn-primary" data-tel href="tel:+19413450141"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call Adrian</a>
       </div>
 
       <h2 class="card-title next-h">What happens next</h2>
@@ -291,7 +291,7 @@ page("booked.html", "You're Booked", "Your 15-minute visit with Adrian is booked
 
       <div class="card talk" style="margin-top:28px">
         <p><strong>Need to reschedule?</strong> Just call or text <span data-cfg="phoneDisplay">(941) 345-0141</span>.</p>
-        <a class="btn btn-ghost" data-tel href="tel:+19413450141"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call Adrian</a>
+        <a class="btn btn-primary" data-tel href="tel:+19413450141"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call Adrian</a>
       </div>
 
       <div class="back-home" style="text-align:center">

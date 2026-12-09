@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- GHL VERSION, built by build_ghl.py. Paste this file into GHL; edit the repo version, not this one. -->
-<!-- LAST CHANGE: Dec 9, 2026: restored 3 hero guarantees -->
+<!-- LAST CHANGE: Dec 9, 2026: design polish - one orange, no black buttons, cleaner footer -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -22,7 +22,7 @@
 
 <title>Sell for 2% Total | Full-Service Listing in Bradenton, Sarasota &amp; St. Pete | The Orange Real Estate Group</title>
 <meta name="description" content="Selling your home yourself? Most FSBOs end up paying a buyer's agent 2.5–3% anyway. Sell for 2% total with a full-service broker: MLS, pro photos, marketing and negotiation. No upfront fees. Cancel anytime.">
-<meta name="theme-color" content="#FF9800">
+<meta name="theme-color" content="#FAA32A">
 <link rel="canonical" href="https://sellfor2.theorangerealestategroup.com/">
 
 <!-- Open Graph / Facebook. In GHL, also set these in the funnel step SEO settings (GHL ignores head tags inside a code block). -->
@@ -78,7 +78,7 @@
 <style>
 /* ============================== TOKENS ============================== */
 :root{
-  --orange:#FF9800;         /* brand. Only ever paired with DARK text (8:1). White on #FF9800 is 2.2:1 and fails WCAG. */
+  --orange:#FAA32A;         /* brand = the logo orange, used for every orange accent so the page has one orange. Pair with dark text. */
   --orange-hover:#F08A00;   /* button hover */
   --orange-press:#DB7A00;   /* button active */
   --logo-orange:#FAA32A;    /* exact orange sampled from the logo. Buttons, final banner, accents. Dark text on it = 8.4:1 */
@@ -135,8 +135,9 @@ section{padding:72px 0;scroll-margin-top:var(--header-h)}
 .btn-primary{background:var(--logo-orange);color:var(--ink);box-shadow:0 6px 18px rgba(250,163,42,.35)}
 .btn-primary:hover{background:var(--logo-orange-hover);transform:translateY(-1px)}
 .btn-primary:active{background:var(--logo-orange-press);transform:none}
-.btn-ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
-.btn-ghost:hover{background:var(--ink);color:#fff}
+/* Secondary buttons: dark-orange outline (no black), fills on hover */
+.btn-ghost{background:#fff;color:var(--orange-ink);border-color:var(--orange-ink)}
+.btn-ghost:hover{background:var(--orange-ink);color:#fff}
 .btn-ghost-light{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.55)}
 .btn-ghost-light:hover{background:#fff;color:var(--ink)}
 .btn-dark{background:var(--ink);color:#fff}
@@ -369,7 +370,7 @@ table.compare{width:100%;min-width:320px;border-collapse:separate;border-spacing
 .field label{display:block;font-weight:700;color:var(--ink);font-size:.88rem;margin-bottom:5px}
 .field input,.field select{width:100%;min-height:48px;border:2px solid var(--line);border-radius:12px;padding:11px 14px;font:500 16px/1.3 var(--font);color:var(--ink);background:#fff;transition:border-color .15s,box-shadow .15s;-webkit-appearance:none;appearance:none}
 .field select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231A1A1A' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") right 14px center/18px no-repeat;padding-right:42px}
-.field input:focus,.field select:focus{outline:0;border-color:var(--orange);box-shadow:0 0 0 4px rgba(255,152,0,.2)}
+.field input:focus,.field select:focus{outline:0;border-color:var(--orange);box-shadow:0 0 0 4px rgba(250,163,42,.25)}
 .field.invalid input,.field.invalid select{border-color:var(--bad)}
 .field .err{display:none;color:var(--bad);font-size:.8rem;font-weight:600;margin-top:4px}
 .field.invalid .err{display:block}
@@ -396,7 +397,7 @@ table.compare{width:100%;min-width:320px;border-collapse:separate;border-spacing
 .final .cta-row{justify-content:center}
 .final .btn-primary{background:#fff;color:var(--orange-ink);box-shadow:0 6px 18px rgba(120,60,0,.18)}
 .final .btn-primary:hover{background:var(--orange-tint)}
-.final .btn-ghost{color:#fff;border-color:#fff}
+.final .btn-ghost{background:transparent;color:#fff;border-color:#fff}
 .final .btn-ghost:hover{background:#fff;color:var(--orange-ink)}
 .final .cta-note{justify-content:center;color:#fff;margin-top:28px}
 .final .cta-note svg{color:#fff}
@@ -405,8 +406,8 @@ table.compare{width:100%;min-width:320px;border-collapse:separate;border-spacing
 /* White footer with orange text. Text uses the darker brand orange (--orange-ink, 4.7:1 on white) so the
    small print stays readable; headings and icons use the logo orange as accents. */
 .footer{background:#fff;color:var(--orange-ink);padding:48px 0 32px;font-size:.92rem;border-top:1px solid var(--orange-tint-2)}
-.footer a{color:var(--orange-ink)}
-.footer a:hover{color:var(--ink)}
+.footer a{color:var(--orange-ink);text-decoration:none}
+.footer a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .footer-grid{display:grid;gap:28px}
 @media (min-width:800px){.footer-grid{grid-template-columns:1.3fr 1fr 1fr}}
 .footer .logo img{height:44px}

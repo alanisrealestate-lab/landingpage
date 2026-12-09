@@ -32,8 +32,8 @@ Live site: https://sellfor2.theorangerealestategroup.com
 
 ## Optional
 
-- [ ] Switch the remaining #FF9800 accents (section labels, 2% badge, calculator slider) to the logo orange #FAA32A.
+- [x] Switch the remaining #FF9800 accents (section labels, 2% badge, calculator slider) to the logo orange #FAA32A.
 - [ ] Make the final orange banner the darker orange (#B35C00) so the white text is easier to read.
 - [ ] Rename the main step's path from `landing-page-page` to something cleaner, like `sell-for-2`.
 - [ ] Make `www.sellfor2.theorangerealestategroup.com` work too: add a CNAME record for `www.sellfor2` with the same value as `sellfor2`, add it as a domain in GHL, and redirect it to the version without www.
-- [ ] Make the "Call Adrian" buttons on the thank-you and "You're booked" pages orange (logo orange #FAA32A, like the other main buttons) instead of the black outline.
+- [x] Make the "Call Adrian" buttons on the thank-you and "You're booked" pages orange (logo orange #FAA32A, like the other main buttons) instead of the black outline.
