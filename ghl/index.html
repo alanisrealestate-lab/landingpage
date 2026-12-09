@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- GHL VERSION, built by build_ghl.py. Paste this file into GHL; edit the repo version, not this one. -->
-<!-- LAST CHANGE: Dec 9, 2026: St. Pete added site-wide -->
+<!-- LAST CHANGE: Dec 9, 2026: hero call line with phone number -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -182,6 +182,9 @@ section{padding:72px 0;scroll-margin-top:var(--header-h)}
 .hero .btn-primary:hover{background:var(--ink);color:#fff}
 .hero .btn-ghost{background:transparent;border-color:var(--ink)}
 .hero .btn-ghost:hover{background:var(--ink);color:#fff}
+.hero-call{margin:16px 0 0;font-size:1rem;font-weight:600;color:var(--ink)}
+.hero-call a{display:inline-flex;align-items:center;gap:6px;font-weight:800;color:var(--ink);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;padding:6px 0}
+.hero-call svg{width:17px;height:17px}
 .hero .pill,.hero .chips li{border-color:transparent}
 
 /* The 3% -> 2% card: the whole pitch in one glance */
@@ -509,6 +512,7 @@ table.compare{width:100%;min-width:320px;border-collapse:separate;border-spacing
         <a class="btn btn-primary" href="#book" data-cta="hero">Book a 15-Min Visit <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
         <a class="btn btn-ghost" href="#calculator" data-cta="hero-calc"><svg aria-hidden="true"><use href="#i-calc"/></svg>See How Much You'd Save</a>
       </div>
+      <p class="hero-call">Prefer a quick call first? <a data-tel href="tel:+19413450141" data-cta="hero-call"><svg aria-hidden="true"><use href="#i-phone"/></svg><span data-cfg="phoneDisplay">(941) 345-0141</span></a></p>
     </div>
 
     <!-- The whole offer in one glance. Placed after the CTAs on mobile so the buttons stay above the fold. -->
