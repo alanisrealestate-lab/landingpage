@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- GHL VERSION, built by build_ghl.py. Paste this file into GHL; edit the repo version, not this one. -->
-<!-- LAST CHANGE: Dec 9, 2026: hero white text like bottom banner -->
+<!-- LAST CHANGE: Dec 9, 2026: hero guarantees as plain text -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -186,7 +186,11 @@ section{padding:72px 0;scroll-margin-top:var(--header-h)}
 .hero-call{margin:16px 0 0;font-size:1rem;font-weight:600;color:#fff}
 .hero-call a{display:inline-flex;align-items:center;gap:6px;font-weight:800;color:#fff;text-decoration:underline;text-underline-offset:3px;white-space:nowrap;padding:6px 0}
 .hero-call svg{width:17px;height:17px}
-.hero .pill,.hero .chips li{border-color:transparent}
+.hero .pill{border-color:transparent}
+/* Guarantees as plain text with checks (not pills) so they don't look like buttons next to the CTAs */
+.hero .chips{gap:8px 20px;margin-bottom:24px}
+.hero .chips li{background:none;border:0;padding:0;border-radius:0;color:#fff;font-size:.95rem;font-weight:700;text-shadow:0 1px 2px rgba(120,60,0,.35)}
+.hero .chips svg{width:20px;height:20px;padding:3px;border-radius:50%;background:#fff;color:var(--orange-ink);flex:none}
 
 /* The 3% -> 2% card: the whole pitch in one glance */
 .price-card{background:#fff;color:var(--ink);border-radius:22px;padding:22px;box-shadow:var(--shadow-lg);border:1px solid var(--orange-tint-2);max-width:420px;width:100%}
