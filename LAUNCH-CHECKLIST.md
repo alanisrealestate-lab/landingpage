@@ -11,7 +11,7 @@ Live site: https://sellfor2.theorangerealestategroup.com
 - [ ] **Social links:** your Facebook, Instagram and Google Business Profile URLs. The footer icons don't go anywhere yet.
 - [ ] **"What if I find a buyer on my own?"** Your exact terms for this FAQ answer and the matching row in the comparison table. Both are still placeholders.
 - [ ] **Service areas:** confirm the FAQ list (Bradenton, Sarasota, Lakewood Ranch, Parrish, Palmetto, Ellenton, plus the surrounding Manatee and Sarasota County area).
-- [ ] **SMS consent wording** under the form. It's placeholder text; have it reviewed, then send any changes.
+- [x] **SMS consent wording** under the form. Shortened Dec 9, 2026 (kept the required pieces: who's texting, automated, not required to buy or sell, rates, frequency, STOP, Privacy Policy).
 
 ## Set up in GHL
 
