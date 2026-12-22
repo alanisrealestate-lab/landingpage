@@ -107,7 +107,7 @@ const CONFIG = {{
   brokerageName:  "The Orange Real Estate Group",
   phoneDisplay:   "(941) 345-0141",
   phoneE164:      "+19413450141",
-  email:          "hello@example.com",       // TODO: your contact email
+  email:          "adrian@adrianalanis.com",       // TODO: your contact email
   officeAddress:  "515 9th St E, Ste #101, Bradenton, FL 34208",
   licenseNumber:  "[LICENSE #]",             // TODO: brokerage license number
   homeUrl:          "index.html",            // the Sell for 2% page ("our website" links point here)
@@ -174,7 +174,7 @@ LEGAL = {
           <li>Withdraw consent at any time, where applicable.</li>
         </ul>
         <!-- TODO: set CONFIG.email at the bottom of this file to the address you want here -->
-        <p>To exercise these rights, please contact us at <a data-mailto href="mailto:hello@example.com"><span data-cfg="email">hello@example.com</span></a>.</p>
+        <p>To exercise these rights, please contact us at <a data-mailto href="mailto:adrian@adrianalanis.com"><span data-cfg="email">adrian@adrianalanis.com</span></a>.</p>
 
         <h2 class="card-title">6. Third-Party Links</h2>
         <p>{OW} may contain links to external sites. We are not responsible for the content or privacy practices of these sites.</p>
