@@ -107,14 +107,14 @@ const CONFIG = {{
   brokerageName:  "The Orange Real Estate Group",
   phoneDisplay:   "(941) 345-0141",
   phoneE164:      "+19413450141",
-  email:          "adrian@adrianalanis.com",       // TODO: your contact email
+  email:          "adrian@adrianalanis.com",
   officeAddress:  "515 9th St E, Ste #101, Bradenton, FL 34208",
-  licenseNumber:  "[LICENSE #]",             // TODO: brokerage license number
+  licenseNumber:  "BK3297706",              // Adrian's broker license
   homeUrl:          "index.html",            // the Sell for 2% page ("our website" links point here)
   privacyPolicyUrl: "privacy.html",
   termsUrl:         "terms.html",
   ghlCalendarUrl:   "https://api.leadconnectorhq.com/widget/booking/WjZqpJiC2H1LUz47E8ZY",
-  social: {{ facebook: "#", instagram: "#", google: "#" }}
+  social: {{ facebook: "https://www.facebook.com/TheOrangeRealEstateGroup", instagram: "https://www.instagram.com/theorangerealestategroup/", google: "https://www.google.com/maps?cid=7302381710586636028", zillow: "https://www.zillow.com/profile/TheOrangeHomeGroup" }}
 }};
 (function () {{
   const $$ = s => Array.from(document.querySelectorAll(s));
