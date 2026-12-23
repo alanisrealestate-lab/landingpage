@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- GHL VERSION, built by build_ghl.py. Paste this file into GHL; edit the repo version, not this one. -->
-<!-- LAST CHANGE: Dec 22, 2026: real contact email, broker license and social links -->
+<!-- LAST CHANGE: Dec 23, 2026: form sends leads to Go High Level -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -1035,7 +1035,8 @@ const CONFIG = {
   traditionalRate:  0.06,
 
   // Go High Level. OPTION (a): Workflow > Trigger "Inbound Webhook" > copy the URL here.
-  ghlWebhookUrl: "",        // TODO e.g. "https://services.leadconnectorhq.com/hooks/XXXX/webhook-trigger/YYYY"
+  // Workflow in GHL: "2% FSBO - Website Form Intake" (folder 2% BOH REVAMPED (2027) > 2) Active Conversations Pipeline).
+  ghlWebhookUrl: "https://services.leadconnectorhq.com/hooks/njoCXV0Cts3zCT2uviub/webhook-trigger/XTbEtM9mg8O2rJPtLs2c",
 
   // OPTION (b): paste a GHL form or calendar URL to REPLACE the native form with the GHL embed.
   // e.g. "https://api.leadconnectorhq.com/widget/form/XXXX" or ".../widget/booking/XXXX". Leave "" to use the native form.
@@ -1171,6 +1172,21 @@ const CONFIG = {
       submitted_at: new Date().toISOString(),
       ...attribution
     };
+    // Field names the GHL workflow reads (contact step, note and alerts to Adrian)
+    payload.firstName = payload.first_name;
+    payload.lastName = payload.last_name;
+    payload.name = name;
+    payload.form = "Sell for 2%";
+    payload.summary = [
+      "Name: " + name,
+      "Phone: " + payload.phone,
+      "Email: " + payload.email,
+      "Property: " + payload.property_address,
+      "Hoping to sell: " + payload.timeline,
+      "Agreed to texts: " + payload.sms_consent,
+      "Page: " + payload.page_url,
+      ...Object.entries(attribution).map(([k, v]) => k + ": " + v)
+    ].join("\n");
 
     try {
       if (CONFIG.ghlWebhookUrl) {
