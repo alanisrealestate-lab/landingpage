@@ -9,7 +9,7 @@ Live site: https://sellfor2.theorangerealestategroup.com
 - [x] **License number:** broker license BK3297706 in the footer.
 - [ ] **Meta Pixel ID** (and a GTM or GA4 ID if you use them), to add ad tracking to all five pages.
 - [x] **Social links:** Facebook, Instagram, Google and Zillow in the footer.
-- [ ] **"What if I find a buyer on my own?"** Your exact terms for this FAQ answer and the matching row in the comparison table. Both are still placeholders.
+- [x] **Own-buyer FAQ.** People the seller names before listing are written into the listing agreement; no commission if one of them buys. Otherwise 2% total.
 - [ ] **Service areas:** confirm the FAQ list (Bradenton, Sarasota, Lakewood Ranch, Parrish, Palmetto, Ellenton, plus the surrounding Manatee and Sarasota County area).
 - [x] **SMS consent wording** under the form. Shortened Dec 9, 2026 (kept the required pieces: who's texting, automated, not required to buy or sell, rates, frequency, STOP, Privacy Policy).
 
