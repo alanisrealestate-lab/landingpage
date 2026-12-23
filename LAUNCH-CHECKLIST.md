@@ -18,7 +18,7 @@ Live site: https://sellfor2.theorangerealestategroup.com
 - [ ] Set the main Sell for 2% step as the domain's **default page**, so the plain domain opens it.
 - [ ] Set the step paths to exactly `thank-you`, `visit-booked`, `privacy-policy` and `terms-of-use`, and paste the matching `ghl/` file into each one.
 - [ ] Set the default 404 page to the main Sell for 2% page.
-- [ ] Calendar: set the redirect after booking to `https://sellfor2.theorangerealestategroup.com/visit-booked`.
+- [x] Calendar: set the redirect after booking to `https://sellfor2.theorangerealestategroup.com/visit-booked`.
 - [ ] Calendar: 15-minute slots, a 30–45 minute buffer, 2–3 hours minimum notice, only the hours you'll go out, and text confirmations plus 24-hour and 2-hour reminders.
 - [ ] Workflows: an instant text after the form, a booking confirmation, the reminders, and a "didn't book" follow-up. The message text is in the chat.
 - [ ] Main step SEO settings: title, description and social image (`images/og-image.jpg`).

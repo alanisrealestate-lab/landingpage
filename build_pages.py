@@ -59,7 +59,7 @@ TRACKING = """<!-- TODO: paste the same Meta Pixel / GTM snippets you use on the
 
 def page(fn, title, desc, main, *, book_btn=True, noindex=False, extra_js=""):
     plain = title.replace("&amp;", "&")
-    book = ('\n      <a class="btn btn-primary" data-cfg-href="homeUrl" data-hash="#book" href="index.html#book">Book a Visit</a>'
+    book = ('\n      <a class="btn btn-primary" data-cfg-href="homeUrl" data-hash="#book" href="index.html#book">Book a Call</a>'
             if book_btn else "")
     robots = '\n<meta name="robots" content="noindex">' if noindex else ""
     html = f"""<!doctype html>
@@ -232,12 +232,12 @@ for fn, (title, desc, body) in LEGAL.items():
   </section>""")
 
 # ---------- Thank-you page: shown right after the form. Lets them pick a time on the GHL calendar. ----------
-page("thank-you.html", "Pick a Time", "Pick a time for your 15-minute visit with Adrian.", """
+page("thank-you.html", "Pick a Time", "Pick a time for your 15-minute call with Adrian.", """
   <section class="page-hero" aria-labelledby="page-h">
     <div class="wrap narrow">
       <span class="eyebrow">Almost done</span>
-      <h1 class="section-title" id="page-h" data-first-name="Got it, {name}! Pick a time for your 15-minute visit.">Got it! Pick a time for your 15-minute visit.</h1>
-      <p class="sub">Choose a day and time that works below. <strong>Nothing to sign at the visit.</strong></p>
+      <h1 class="section-title" id="page-h" data-first-name="Got it, {name}! Pick a time for your 15‑minute call.">Got it! Pick a time for your 15‑minute call.</h1>
+      <p class="sub">Choose a day and time that works below. Adrian will call you then. <strong>Nothing to sign.</strong></p>
     </div>
   </section>
 
@@ -245,19 +245,19 @@ page("thank-you.html", "Pick a Time", "Pick a time for your 15-minute visit with
     <div class="wrap narrow">
       <!-- GHL booking calendar. Its iframe src is filled in by the script below so your name, email and phone carry over. -->
       <div class="card cal-card">
-        <iframe id="ghl-cal" title="Pick a time for your visit" scrolling="no" src="https://api.leadconnectorhq.com/widget/booking/WjZqpJiC2H1LUz47E8ZY"></iframe>
+        <iframe id="ghl-cal" title="Pick a time for your call" scrolling="no" src="https://api.leadconnectorhq.com/widget/booking/WjZqpJiC2H1LUz47E8ZY"></iframe>
       </div>
 
       <div class="card talk">
-        <p><strong>Rather talk first?</strong> No problem. Adrian will call or text you shortly from <span data-cfg="phoneDisplay">(941) 345-0141</span>.</p>
+        <p><strong>Rather talk now?</strong> Call Adrian at <span data-cfg="phoneDisplay">(941) 345-0141</span>.</p>
         <a class="btn btn-primary" data-tel href="tel:+19413450141"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call Adrian</a>
       </div>
 
       <h2 class="card-title next-h">What happens next</h2>
       <ol class="steps three">
-        <li class="step"><h3>Pick a time</h3><p>Choose any open slot above. You'll get a text confirmation right away.</p></li>
-        <li class="step"><h3>Adrian confirms</h3><p>A quick call or text to say hi and confirm the address.</p></li>
-        <li class="step"><h3>15-minute visit</h3><p>He comes by, walks the house and explains the program. Nothing to sign.</p></li>
+        <li class="step"><h3>Pick a time</h3><p>Choose any open slot above. You'll get a text confirmation.</p></li>
+        <li class="step"><h3>15-minute call</h3><p>Adrian calls, asks about your home and explains the program. Nothing to sign.</p></li>
+        <li class="step"><h3>Set up a visit</h3><p>If it's a good fit, you'll pick a time for him to see the house.</p></li>
       </ol>
     </div>
   </section>""", book_btn=False, noindex=True, extra_js="""
@@ -270,13 +270,13 @@ page("thank-you.html", "Pick a Time", "Pick a time for your 15-minute visit with
   const s = document.createElement("script"); s.src = "https://link.msgsndr.com/js/form_embed.js"; s.async = true; document.body.appendChild(s);""")
 
 # ---------- Booked page: set as the calendar's redirect after someone books a time. ----------
-page("booked.html", "You're Booked", "Your 15-minute visit with Adrian is booked.", """
+page("booked.html", "You're Booked", "Your 15-minute call with Adrian is booked.", """
   <section class="page-hero" aria-labelledby="page-h">
     <div class="wrap narrow">
       <div class="done-ic" aria-hidden="true"><svg><use href="#i-tick"/></svg></div>
       <span class="eyebrow">You're booked</span>
-      <h1 class="section-title" id="page-h" data-first-name="See you soon, {name}!">See you soon!</h1>
-      <p class="sub">Your 15-minute visit is on the calendar. <strong>You'll get a text confirmation shortly</strong>, plus a reminder before the visit.</p>
+      <h1 class="section-title" id="page-h" data-first-name="Your call is booked, {name}!">Your call is booked!</h1>
+      <p class="sub">Adrian will call you at the time you picked. <strong>You'll get a text confirmation</strong>, plus a reminder an hour before the call.</p>
     </div>
   </section>
 
@@ -285,8 +285,8 @@ page("booked.html", "You're Booked", "Your 15-minute visit with Adrian is booked
       <h2 class="card-title" style="text-align:center">What happens next</h2>
       <ol class="steps three">
         <li class="step"><h3>Check your texts</h3><p>Your confirmation with the day and time is on its way.</p></li>
-        <li class="step"><h3>Adrian confirms</h3><p>A quick call or text to say hi and confirm the address.</p></li>
-        <li class="step"><h3>15-minute visit</h3><p>He walks the house and explains the program. <strong>Nothing to sign.</strong></p></li>
+        <li class="step"><h3>15-minute call</h3><p>Adrian calls, asks about your home and explains the program. <strong>Nothing to sign.</strong></p></li>
+        <li class="step"><h3>Set up a visit</h3><p>If it's a good fit, you'll pick a time for him to see the house.</p></li>
       </ol>
 
       <div class="card talk" style="margin-top:28px">
@@ -299,7 +299,7 @@ page("booked.html", "You're Booked", "Your 15-minute visit with Adrian is booked
       </div>
     </div>
   </section>""", book_btn=False, noindex=True, extra_js="""
-  // Counts a booked visit in Meta / Google (if the pixel or GTM is installed on this page)
+  // Counts a booked call in Meta / Google (if the pixel or GTM is installed on this page)
   if (typeof window.fbq === "function") fbq("track", "Schedule");
   if (typeof window.gtag === "function") gtag("event", "book_appointment");
-  (window.dataLayer = window.dataLayer || []).push({ event: "visit_booked" });""")
+  (window.dataLayer = window.dataLayer || []).push({ event: "call_booked" });""")

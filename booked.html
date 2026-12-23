@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- You're Booked: built by build_pages.py from index.html. Edit the build script, not this file. -->
 <title>You're Booked | The Orange Real Estate Group</title>
-<meta name="description" content="Your 15-minute visit with Adrian is booked.">
+<meta name="description" content="Your 15-minute call with Adrian is booked.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#FAA32A">
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
@@ -213,8 +213,8 @@ section{padding:72px 0;scroll-margin-top:var(--header-h)}
     <div class="wrap narrow">
       <div class="done-ic" aria-hidden="true"><svg><use href="#i-tick"/></svg></div>
       <span class="eyebrow">You're booked</span>
-      <h1 class="section-title" id="page-h" data-first-name="See you soon, {name}!">See you soon!</h1>
-      <p class="sub">Your 15-minute visit is on the calendar. <strong>You'll get a text confirmation shortly</strong>, plus a reminder before the visit.</p>
+      <h1 class="section-title" id="page-h" data-first-name="Your call is booked, {name}!">Your call is booked!</h1>
+      <p class="sub">Adrian will call you at the time you picked. <strong>You'll get a text confirmation</strong>, plus a reminder an hour before the call.</p>
     </div>
   </section>
 
@@ -223,8 +223,8 @@ section{padding:72px 0;scroll-margin-top:var(--header-h)}
       <h2 class="card-title" style="text-align:center">What happens next</h2>
       <ol class="steps three">
         <li class="step"><h3>Check your texts</h3><p>Your confirmation with the day and time is on its way.</p></li>
-        <li class="step"><h3>Adrian confirms</h3><p>A quick call or text to say hi and confirm the address.</p></li>
-        <li class="step"><h3>15-minute visit</h3><p>He walks the house and explains the program. <strong>Nothing to sign.</strong></p></li>
+        <li class="step"><h3>15-minute call</h3><p>Adrian calls, asks about your home and explains the program. <strong>Nothing to sign.</strong></p></li>
+        <li class="step"><h3>Set up a visit</h3><p>If it's a good fit, you'll pick a time for him to see the house.</p></li>
       </ol>
 
       <div class="card talk" style="margin-top:28px">
@@ -266,7 +266,7 @@ section{padding:72px 0;scroll-margin-top:var(--header-h)}
           <li><a data-cfg-href="homeUrl" data-hash="#calculator" href="index.html#calculator">Savings calculator</a></li>
           <li><a data-cfg-href="homeUrl" data-hash="#compare" href="index.html#compare">Compare options</a></li>
           <li><a data-cfg-href="homeUrl" data-hash="#faq" href="index.html#faq">FAQ</a></li>
-          <li><a data-cfg-href="homeUrl" data-hash="#book" href="index.html#book">Book a visit</a></li>
+          <li><a data-cfg-href="homeUrl" data-hash="#book" href="index.html#book">Book a call</a></li>
           <li><a data-cfg-href="privacyPolicyUrl" href="privacy.html">Privacy Policy</a></li>
           <li><a data-cfg-href="termsUrl" href="terms.html">Terms of Use</a></li>
         </ul>
@@ -309,10 +309,10 @@ const CONFIG = {
   let lead = {}; try { lead = JSON.parse(sessionStorage.getItem("sf2_lead") || "{}"); } catch (e) {}
   $$("[data-first-name]").forEach(el => { if (lead.first_name) el.textContent = el.dataset.firstName.replace("{name}", lead.first_name); });
 
-  // Counts a booked visit in Meta / Google (if the pixel or GTM is installed on this page)
+  // Counts a booked call in Meta / Google (if the pixel or GTM is installed on this page)
   if (typeof window.fbq === "function") fbq("track", "Schedule");
   if (typeof window.gtag === "function") gtag("event", "book_appointment");
-  (window.dataLayer = window.dataLayer || []).push({ event: "visit_booked" });
+  (window.dataLayer = window.dataLayer || []).push({ event: "call_booked" });
 })();
 </script>
 </body>
